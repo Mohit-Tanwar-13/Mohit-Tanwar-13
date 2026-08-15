@@ -88,7 +88,7 @@ To grow into a strong **Data Analyst / Business Intelligence professional** who 
 
 ## 🤝 Let's Connect
 
-- 💼 LinkedIn: **[Connect with me](www.linkedin.com/in/mohit-tanwar-55b606217)**
+- 💼 LinkedIn: **[Connect with me](https://www.linkedin.com/in/mohit-tanwar-55b606217/)**
 - 🐙 GitHub: **[Explore my projects](https://github.com/Mohit-Tanwar-13)**
 
 ---
